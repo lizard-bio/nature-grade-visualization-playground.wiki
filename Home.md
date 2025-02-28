@@ -1,1 +1,1 @@
-Welcome to the nature-grade-visualization-playground wiki!
+Welcome to the wiki of the BioLizard style packages.
